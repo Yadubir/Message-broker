@@ -4,3 +4,4 @@
 /Users/yadubirjha/Documents/Programs/Message broker/infinite-expanse/broker-config/src/main/java/com/broker/core/model/Message.java
 /Users/yadubirjha/Documents/Programs/Message broker/infinite-expanse/broker-config/src/main/java/com/broker/core/model/ProduceResult.java
 /Users/yadubirjha/Documents/Programs/Message broker/infinite-expanse/broker-config/src/main/java/com/broker/core/model/TopicMetadata.java
+/Users/yadubirjha/Documents/Programs/Message broker/infinite-expanse/broker-config/src/main/java/com/broker/storage/Segment.java

@@ -1,1 +1,2 @@
 com/broker/core/MessageTest.class
+com/broker/storage/SegmentTest.class

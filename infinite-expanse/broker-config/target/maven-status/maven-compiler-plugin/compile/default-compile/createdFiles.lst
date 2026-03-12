@@ -4,3 +4,4 @@ com/broker/core/model/TopicMetadata.class
 com/broker/config/BrokerConfig.class
 com/broker/config/ConfigDefaults.class
 com/broker/core/model/ProduceResult.class
+com/broker/storage/Segment.class
