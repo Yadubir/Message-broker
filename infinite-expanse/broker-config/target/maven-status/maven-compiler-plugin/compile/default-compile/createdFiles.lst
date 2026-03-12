@@ -1,3 +1,6 @@
-com/broker/config/ConfigDefaults.class
+com/broker/core/model/Message.class
 com/broker/config/ConfigLoader.class
+com/broker/core/model/TopicMetadata.class
 com/broker/config/BrokerConfig.class
+com/broker/config/ConfigDefaults.class
+com/broker/core/model/ProduceResult.class
